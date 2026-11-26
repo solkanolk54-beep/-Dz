@@ -1,0 +1,6 @@
+{
+  "name": "وثّق DZ — منصة الرصد والتدقيق",
+  "description": "منصة مدنية جزائرية لرصد وتوثيق حالات القطع التعسفي للكهرباء والغاز والماء وتدقيقها جغرافياً ومقارنتها بالتعليمات الوزارية.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
